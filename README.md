@@ -26,6 +26,8 @@ From frosted surfaces to responsive refraction, the focus is on both visual qual
 
 ## ✦ Glass laboratory
 
+![Material, motion and verification workflow](assets/lab-panels.svg)
+
 | Feature | What we're exploring |
 | --- | --- |
 | Refraction | Lens-like distortion and light bending |
@@ -39,6 +41,9 @@ From frosted surfaces to responsive refraction, the focus is on both visual qual
 
 ## ◎ Benchmark
 
+<details>
+<summary><strong>Scoring rubric · 100 points</strong></summary>
+
 Each AI receives the same prompt. Evaluate the actual working result, not just a screenshot.
 
 | Criterion | Points |
@@ -51,12 +56,16 @@ Each AI receives the same prompt. Evaluate the actual working result, not just a
 | Accessibility | 5 |
 | **Total** | **100** |
 
+</details>
+
 Record the model, prompt, browser, device and test conditions alongside every score. Clearly distinguish measured results from subjective ratings.
 
 
 ---
 
 ## 🏆 AI leaderboard
+
+### Free plan · Preliminary ranking
 
 <sub>Community starting ranking · Free plans · Not a verified benchmark</sub>
 
@@ -114,7 +123,7 @@ Complete runnable code, a debug screen to toggle each effect, and a final pass/f
 | GPT (ChatGPT) | 2 | 85 | tested |
 | Gemini | 3 | — | Untested |
 
-The order above is a starting opinion, not evidence of completed tests. Record exact model versions, date, platform, hardware, FPS measurements and pass/fail results before assigning scores. Paid plans must be tested separately.
+The scores and test labels above are project-reported and have not been independently verified. The ranking is a starting opinion, not evidence of a controlled benchmark. Record exact model versions, date, platform, hardware, FPS measurements and pass/fail results before assigning scores. Paid plans must be tested separately.
 
 ### Effect checklist
 
@@ -130,6 +139,9 @@ The order above is a starting opinion, not evidence of completed tests. Record e
 
 ## ◇ Roadmap
 
+<details>
+<summary><strong>Project milestones</strong></summary>
+
 - [ ] Publish the shared benchmark prompt
 - [ ] Build an interactive glass playground
 - [ ] Add adjustable glass parameters and live preview
@@ -138,9 +150,32 @@ The order above is a starting opinion, not evidence of completed tests. Record e
 - [ ] Publish reproducible performance tests
 - [ ] Collect community submissions
 
+</details>
+
 ## ✦ Contribute
 
 Have a glass implementation or benchmark result? Open an [issue](https://github.com/zynoveros-web/OverGlass/issues) with your model, prompt, source code and test results.
+
+### Submission template
+
+<details>
+<summary><strong>Copy the benchmark report template</strong></summary>
+
+```text
+Model and version:
+Plan (free / paid):
+Test date:
+Target platform:
+Device / GPU / browser:
+Prompt version:
+Source code or demo:
+Measured FPS and test duration:
+Effect pass / fail / untested:
+Score and scoring notes:
+Known limitations:
+```
+
+</details>
 
 ## ◈ Project status
 
@@ -153,6 +188,8 @@ OverGlass is in its early planning stage. Features listed above are goals, not c
 **◈ OverGlass** · An OverOS project
 
 *Build. Compare. Refine.*
+
+[Report a result](https://github.com/zynoveros-web/OverGlass/issues/new) · [View commits](https://github.com/zynoveros-web/OverGlass/commits/main/) · [Star the project](https://github.com/zynoveros-web/OverGlass/stargazers)
 
 [Back to top](#-overglass)
 
