@@ -6,6 +6,8 @@
 
 **A graphics lab for the next generation of glass interfaces.**
 
+[Open the interactive dashboard](index.html) · [Enable GitHub Pages](https://github.com/zynoveros-web/OverGlass/settings/pages)
+
 `GRAPHICS LAB` · `AI BENCHMARK` · `OVEROS`
 
 [![GitHub stars](https://img.shields.io/github/stars/zynoveros-web/OverGlass?style=for-the-badge&color=6478ff)](https://github.com/zynoveros-web/OverGlass/stargazers)
@@ -71,6 +73,8 @@ Record the model, prompt, browser, device and test conditions alongside every sc
 ---
 
 ## 🏆 AI leaderboard
+
+The [interactive dashboard](index.html) includes animated cards and free/paid plan views. Paid results are not yet established.
 
 ![Illustrated preliminary free-plan ranking](assets/leaderboard.svg)
 
@@ -189,6 +193,10 @@ Known limitations:
 </details>
 
 ## ◈ Project status
+
+### Run the dashboard
+
+Open `index.html` using a local web server (for example, VS Code Live Server) to load the prompt and use the copy button. To publish it, enable GitHub Pages in repository Settings → Pages and select the main branch and root folder. The dashboard is a static site; it does not collect or verify results automatically.
 
 <details>
 <summary><strong>Current release status</strong></summary>
