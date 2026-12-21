@@ -6,7 +6,7 @@
 
 **A graphics lab for the next generation of glass interfaces.**
 
-[Open the interactive dashboard](index.html) · [Enable GitHub Pages](https://github.com/zynoveros-web/OverGlass/settings/pages)
+[Explore the benchmark](#-benchmark) · [View the prompt](benchmark/prompt.txt) · [Submit results](https://github.com/zynoveros-web/OverGlass/issues/new)
 
 `GRAPHICS LAB` · `AI BENCHMARK` · `OVEROS`
 
@@ -74,7 +74,7 @@ Record the model, prompt, browser, device and test conditions alongside every sc
 
 ## 🏆 AI leaderboard
 
-The [interactive dashboard](index.html) includes animated cards and free/paid plan views. Paid results are not yet established.
+The ranking below is maintained directly in this README. Paid results are not yet established.
 
 ![Illustrated preliminary free-plan ranking](assets/leaderboard.svg)
 
@@ -158,9 +158,6 @@ The scores and test labels above are project-reported and have not been independ
 <summary><strong>Project milestones</strong></summary>
 
 - [ ] Publish the shared benchmark prompt
-- [ ] Build an interactive glass playground
-- [ ] Add adjustable glass parameters and live preview
-- [ ] Export runnable source code
 - [ ] Build a comparison leaderboard
 - [ ] Publish reproducible performance tests
 - [ ] Collect community submissions
@@ -194,16 +191,9 @@ Known limitations:
 
 ## ◈ Project status
 
-### Run the dashboard
+### Using the repository
 
-Open `index.html` using a local web server (for example, VS Code Live Server) to load the prompt and use the copy button. To publish it, enable GitHub Pages in repository Settings → Pages and select the main branch and root folder. The dashboard is a static site; it does not collect or verify results automatically.
-
-<details>
-<summary><strong>Current release status</strong></summary>
-
-OverGlass is in its early planning stage. The benchmark prompt, rubric and project artwork are available in this repository. The interactive playground, code export and automated testing are planned, not completed releases.
-
-</details>
+Read the benchmark prompt and rubric directly on GitHub. Submit results through an issue; no website, server or installation is required.
 
 ---
 
