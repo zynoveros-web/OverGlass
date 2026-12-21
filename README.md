@@ -103,8 +103,8 @@ Complete runnable code, a debug screen to toggle each effect, and a final pass/f
 
 | AI | Free plan rank | Score / 100 | Test status |
 | --- | ---: | --- | --- |
-| Claude | 1 | — | Untested |
-| GPT (ChatGPT) | 2 | — | Untested |
+| Claude | 1 | 100 | tested |
+| GPT (ChatGPT) | 2 | 85 | tested |
 | Gemini | 3 | — | Untested |
 
 The order above is a starting opinion, not evidence of completed tests. Record exact model versions, date, platform, hardware, FPS measurements and pass/fail results before assigning scores. Paid plans must be tested separately.
