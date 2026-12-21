@@ -1,6 +1,6 @@
 <div align="center">
 
-![OverGlass — Liquid Glass AI Benchmark](assets/overglass-banner.svg)
+![OverGlass — Liquid Glass AI Benchmark](assets/hero-v2.svg)
 
 # ◈ OverGlass
 
@@ -12,7 +12,7 @@
 [![GitHub forks](https://img.shields.io/github/forks/zynoveros-web/OverGlass?style=for-the-badge&color=8b5cf6)](https://github.com/zynoveros-web/OverGlass/forks)
 [![GitHub issues](https://img.shields.io/github/issues/zynoveros-web/OverGlass?style=for-the-badge&color=06b6d4)](https://github.com/zynoveros-web/OverGlass/issues)
 
-[Explore](#-the-vision) · [Glass lab](#-glass-laboratory) · [Leaderboard](#-ai-leaderboard) · [Prompt](#-official-benchmark-prompt) · [Roadmap](#-roadmap) · [Contribute](#-contribute)
+[Explore](#-the-vision) · [Quick start](#-quick-start) · [Glass lab](#-glass-laboratory) · [Leaderboard](#-ai-leaderboard) · [Prompt](#-official-benchmark-prompt) · [Roadmap](#-roadmap) · [Contribute](#-contribute)
 
 </div>
 
@@ -23,6 +23,13 @@
 OverGlass is an experimental project exploring how well AI can create beautiful, functional Liquid Glass interfaces. The goal is to compare implementations using the same prompt and a consistent evaluation rubric.
 
 From frosted surfaces to responsive refraction, the focus is on both visual quality and real interaction.
+
+## ◇ Quick start
+
+1. Open the [official prompt](benchmark/prompt.txt) and choose a target platform.
+2. Run the same prompt with each AI under comparable conditions.
+3. Evaluate the runnable output using the [100-point rubric](#-benchmark).
+4. Submit evidence and results through an [issue](https://github.com/zynoveros-web/OverGlass/issues/new).
 
 ## ✦ Glass laboratory
 
@@ -65,6 +72,8 @@ Record the model, prompt, browser, device and test conditions alongside every sc
 
 ## 🏆 AI leaderboard
 
+![Illustrated preliminary free-plan ranking](assets/leaderboard.svg)
+
 ### Free plan · Preliminary ranking
 
 <sub>Community starting ranking · Free plans · Not a verified benchmark</sub>
@@ -81,6 +90,8 @@ Record the model, prompt, browser, device and test conditions alongside every sc
 
 <details>
 <summary><strong>▸ Open the full benchmark prompt</strong></summary>
+
+[Open the standalone prompt](benchmark/prompt.txt) · [Download source](https://raw.githubusercontent.com/zynoveros-web/OverGlass/main/benchmark/prompt.txt)
 
 Copy the prompt below into each AI. Replace [platform] with the same target platform for every test. Keep the prompt and test conditions identical.
 
@@ -179,7 +190,12 @@ Known limitations:
 
 ## ◈ Project status
 
-OverGlass is in its early planning stage. Features listed above are goals, not completed releases.
+<details>
+<summary><strong>Current release status</strong></summary>
+
+OverGlass is in its early planning stage. The benchmark prompt, rubric and project artwork are available in this repository. The interactive playground, code export and automated testing are planned, not completed releases.
+
+</details>
 
 ---
 
