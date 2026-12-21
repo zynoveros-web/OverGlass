@@ -8,7 +8,7 @@
 
 Material · Motion · Interaction · Performance
 
-[Benchmark](#benchmark) · [Leaderboard](#leaderboard) · [Prompt](benchmark/prompt.txt) · [Contribute](#contribute)
+[Benchmark](#benchmark) · [Leaderboard](#leaderboard) · [Prompt](benchmark/prompt.txt) · [VS Code](#use-with-vs-code) · [Contribute](#contribute)
 
 </div>
 
@@ -64,6 +64,20 @@ The same prompt and scoring rubric should be used for every model. Screenshots a
 3. Run the generated implementation and record evidence.
 4. Score against the rubric; mark untested effects honestly.
 5. Submit the results through an issue.
+
+## Use with VS Code
+
+**No AI required.** Open OverGlass in Visual Studio Code and build or evaluate your own glass interface manually. The prompt, rubric and artwork are available as ordinary project files.
+
+```sh
+git clone https://github.com/zynoveros-web/OverGlass.git
+cd OverGlass
+code .
+```
+
+If `code` is unavailable, use **File → Open Folder** in VS Code. Read the [complete VS Code setup guide](docs/vscode.md) for prerequisites, manual testing and troubleshooting.
+
+This is a local benchmark workspace, not a packaged VS Code extension or a finished glass app. You can write your own implementation without an AI assistant; label any AI-assisted results separately.
 
 ## Contribute
 
