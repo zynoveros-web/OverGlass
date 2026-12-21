@@ -4,31 +4,38 @@
 
 # OverGlass
 
-**An independent AI graphics benchmark**
+**The liquid glass graphics benchmark**
 
 Material · Motion · Interaction · Performance
 
-[Benchmark](#benchmark) · [Leaderboard](#leaderboard) · [Prompt](benchmark/prompt.txt) · [VS Code](#use-with-vs-code) · [Contribute](#contribute)
+[Explore the lab](#glass-laboratory) · [v4 specification](benchmark/liquid-glass-v4.md) · [Leaderboard](#leaderboard) · [VS Code](#use-with-vs-code) · [Contribute](#contribute)
 
 </div>
 
 ---
 
-## The vision
+## Liquid Glass v4
 
-OverGlass explores how different AI models build glass interfaces. The challenge is not simply to draw a translucent panel: it is to deliver a working material with convincing light, responsive motion and accessible controls.
+A graphics engineering challenge for a convincing, interactive glass material. The new specification focuses on continuous liquid merging, real GPU refraction, interruptible motion and evidence-based testing.
 
-The same prompt and scoring rubric should be used for every model. Screenshots alone are not enough.
+[Read the v4 engineering specification](benchmark/liquid-glass-v4.md) · [Original benchmark prompt](benchmark/prompt.txt)
+
+| Material | Motion | Verification |
+| --- | --- | --- |
+| Lensing and dispersion | Continuous merge and split | Frame captures |
+| Fresnel and highlights | Press and spring recovery | 30-second benchmarks |
+| Frost and adaptive tint | Morphing and navigation | Accessibility and contrast |
+
+The core kit stays focused on **toggle, slider and tabs**. Experimental effects and diagnostics belong on a separate Debug screen.
 
 ## Glass laboratory
 
 ![Material, motion and verification](assets/lab-panels.svg)
 
-| Study | What to evaluate |
-| --- | --- |
-| Material | Lensing, dispersion, Fresnel, frost and tint |
-| Motion | Press, merge, morph and interruptible navigation |
-| Verification | Frame rate, accessibility and pass/fail evidence |
+- **Material:** bend the scene near the rim, with subtle chromatic dispersion, light-following highlights and adjustable frost.
+- **Liquid merging:** two droplets form a continuous neck, then pinch apart without seams or jumps.
+- **Interaction:** draggable lens thumbs, spring motion, keyboard controls and smooth interruption.
+- **Verification:** real frame timings, labeled capture sheets, contrast checks and honest pass/fail evidence.
 
 ## Leaderboard
 
@@ -40,7 +47,7 @@ The same prompt and scoring rubric should be used for every model. Screenshots a
 | 2 | GPT (ChatGPT) | Free | 85/100 |
 | 3 | Gemini | Free | Untested |
 
-**Important:** These are preliminary project-reported results, not independently verified measurements. Exact model versions and test conditions matter. Paid plans may differ; no paid-plan ranking has been established.
+**Preliminary, project-reported results only.** These are not independently verified and do not represent v4 results. Record exact model versions, devices and test conditions. No paid-plan ranking has been established.
 
 ## Benchmark
 
@@ -59,15 +66,15 @@ The same prompt and scoring rubric should be used for every model. Screenshots a
 
 </details>
 
-1. Open the [official benchmark prompt](benchmark/prompt.txt).
-2. Choose the same target platform and prompt for every model.
-3. Run the generated implementation and record evidence.
-4. Score against the rubric; mark untested effects honestly.
-5. Submit the results through an issue.
+1. Choose the same prompt version and target platform for every model.
+2. Build the implementation and run it on a documented device.
+3. Capture merge, drag and navigation benchmarks and visual evidence.
+4. Score the fidelity rubric; mark untested effects honestly.
+5. Submit the result through an issue.
 
 ## Use with VS Code
 
-**No AI required.** Open OverGlass in Visual Studio Code and build or evaluate your own glass interface manually. The prompt, rubric and artwork are available as ordinary project files.
+**No AI required.** Open OverGlass in Visual Studio Code and build or evaluate your own glass interface manually.
 
 ```sh
 git clone https://github.com/zynoveros-web/OverGlass.git
@@ -75,13 +82,13 @@ cd OverGlass
 code .
 ```
 
-If `code` is unavailable, use **File → Open Folder** in VS Code. Read the [complete VS Code setup guide](docs/vscode.md) for prerequisites, manual testing and troubleshooting.
+If `code` is unavailable, use **File → Open Folder** in VS Code. Read the [VS Code setup guide](docs/vscode.md) for prerequisites, manual testing and troubleshooting.
 
-This is a local benchmark workspace, not a packaged VS Code extension or a finished glass app. You can write your own implementation without an AI assistant; label any AI-assisted results separately.
+This is a benchmark workspace, not a packaged VS Code extension or a finished glass app. Label AI-assisted results separately.
 
 ## Contribute
 
-[Submit a benchmark result](https://github.com/zynoveros-web/OverGlass/issues/new) or [browse existing issues](https://github.com/zynoveros-web/OverGlass/issues).
+[Submit a benchmark result](https://github.com/zynoveros-web/OverGlass/issues/new) or [browse issues](https://github.com/zynoveros-web/OverGlass/issues).
 
 <details>
 <summary><strong>Benchmark report template</strong></summary>
@@ -94,8 +101,10 @@ Target platform:
 Device / GPU / browser:
 Prompt version:
 Source code or demo:
-Measured FPS and test duration:
+Measured FPS, median and p95 frame time:
+Benchmark duration and quality level:
 Effect pass / fail / untested:
+Fidelity scores and frame evidence:
 Score and scoring notes:
 Known limitations:
 ```
@@ -106,7 +115,8 @@ Known limitations:
 
 - [x] Publish the shared benchmark prompt
 - [x] Publish a scoring rubric
-- [ ] Collect reproducible community submissions
+- [x] Publish the v4 engineering specification
+- [ ] Collect reproducible v4 implementations
 - [ ] Verify results across devices and model versions
 - [ ] Establish a separate paid-plan ranking
 
