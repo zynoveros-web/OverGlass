@@ -1,22 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440"><defs>
-<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#171e27"/><stop offset=".5" stop-color="#171e27"/><stop offset="1" stop-color="#171e27"/></linearGradient>
-<linearGradient id="rim" x2="1" y2="1"><stop stop-color="#b8d7e8"/><stop offset=".35" stop-color="#829eb3"/><stop offset=".65" stop-color="#829eb3"/><stop offset="1" stop-color="#b8d7e8"/></linearGradient>
-<linearGradient id="glass" x2="1" y2="1"><stop stop-color="#b8faff" stop-opacity=".3"/><stop offset=".48" stop-color="#7c7aff" stop-opacity=".07"/><stop offset="1" stop-color="#7edaff" stop-opacity=".2"/></linearGradient>
-<radialGradient id="halo"><stop stop-color="#765cff" stop-opacity=".65"/><stop offset="1" stop-color="#765cff" stop-opacity="0"/></radialGradient>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a7baff" stroke-opacity=".09"/></pattern>
-</defs><rect width="1200" height="440" rx="22" fill="url(#bg)"/><rect width="1200" height="440" rx="22" fill="url(#grid)"/><ellipse cx="885" cy="220" rx="315" ry="220" fill="url(#halo)"/>
-<g transform="translate(884 217)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="7s" repeatCount="indefinite"/><g transform="rotate(-15)">
-<rect x="-145" y="-145" width="290" height="290" rx="64" transform="translate(22 22)" fill="#182047" stroke="#7b80f4" stroke-width="2"/>
-<rect x="-145" y="-145" width="290" height="290" rx="64" fill="url(#glass)" stroke="url(#rim)" stroke-width="3"/>
-<rect x="-133" y="-133" width="266" height="266" rx="53" fill="none" stroke="#e2faff" stroke-opacity=".35"/>
-<path d="M0 -85L85 0 0 85 -85 0Z" fill="url(#glass)" stroke="url(#rim)" stroke-width="5"/>
-<path d="M0 -50L50 0 0 50 -50 0Z" fill="#b8caff" fill-opacity=".22" stroke="#d8faff" stroke-width="2"/>
-<path d="M-95 -112 Q-30 -140 78 -114" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/>
-</g></g></g>
-<g font-family="Arial,Helvetica,sans-serif"><text x="64" y="76" fill="#aebcff" font-size="16" font-weight="bold" letter-spacing="5">OVEROS / GRAPHICS LAB</text>
-<text x="58" y="192" fill="#fff" font-size="98" font-weight="bold" letter-spacing="-5">OverGlass</text>
-<text x="64" y="243" fill="#d3ddff" font-size="27">Liquid Glass AI Benchmark</text>
-<text x="64" y="285" fill="#b4c3ed" font-size="18">A lab for materials, motion and measurable results.</text>
-<rect x="64" y="326" width="385" height="48" rx="24" fill="url(#glass)" stroke="url(#rim)"/>
-<text x="87" y="356" fill="#e3edff" font-size="15" font-weight="bold" letter-spacing="2">RENDER / TEST / COMPARE</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111820"/><stop offset="1" stop-color="#202d39"/></linearGradient>
+<linearGradient id="edge" x2="1" y2="1"><stop stop-color="#f1fbff"/><stop offset=".28" stop-color="#7e9cb1"/><stop offset=".56" stop-color="#35495c"/><stop offset=".8" stop-color="#b7d5e5"/><stop offset="1" stop-color="#547185"/></linearGradient>
+<linearGradient id="glass" x2="1" y2="1"><stop stop-color="#cbeeff" stop-opacity=".55"/><stop offset=".45" stop-color="#7894a8" stop-opacity=".12"/><stop offset="1" stop-color="#b9d9ec" stop-opacity=".35"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#b6cbd8" stroke-opacity=".09"/></pattern>
+</defs>
+<rect width="1200" height="400" rx="18" fill="url(#bg)"/><rect width="1200" height="400" rx="18" fill="url(#grid)"/>
+<path d="M48 48H1152M48 352H1152" stroke="#9db5c5" stroke-opacity=".35"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="60" y="86" fill="#a9c2d2" font-size="15" font-weight="bold" letter-spacing="4">OVEROS / GRAPHICS LAB</text>
+<text x="54" y="193" fill="#f4f7f9" font-size="100" font-weight="bold" letter-spacing="-6">OverGlass</text>
+<text x="60" y="244" fill="#d5e1e9" font-size="25">Liquid Glass AI Benchmark</text>
+<text x="60" y="284" fill="#9fb4c4" font-size="17">Material · Motion · Interaction · Performance</text>
+<text x="60" y="330" fill="#9fb4c4" font-size="12" letter-spacing="2">INDEPENDENT PROJECT / 01</text></g>
+<g transform="translate(915 196)">
+<ellipse rx="195" ry="120" fill="none" stroke="#8ba7bb" stroke-opacity=".35" stroke-dasharray="3 7"/>
+<path d="M-210 0H210M0 -143V143" stroke="#9db5c5" stroke-opacity=".25" stroke-dasharray="4 8"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="7s" repeatCount="indefinite"/>
+<g transform="rotate(-12)"><rect x="-125" y="-100" width="250" height="210" rx="48" transform="translate(13 15)" fill="#16212c" stroke="#526b7e" stroke-width="2"/>
+<rect x="-125" y="-100" width="250" height="210" rx="48" fill="url(#glass)" stroke="url(#edge)" stroke-width="3"/>
+<rect x="-116" y="-91" width="232" height="192" rx="40" fill="none" stroke="#d3e9f5" stroke-opacity=".4"/>
+<path d="M0 -66L69 4 0 74 -69 4Z" fill="url(#glass)" stroke="url(#edge)" stroke-width="3"/>
+<path d="M0 -37L40 4 0 45 -40 4Z" fill="url(#glass)" stroke="#c5e3f3" stroke-width="2"/>
+<path d="M-98 -68Q-75 -91 -36 -91H48" fill="none" stroke="#effaff" stroke-opacity=".75" stroke-width="3" stroke-linecap="round"/>
+</g></g></g></svg>
