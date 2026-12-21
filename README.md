@@ -51,6 +51,76 @@ Each AI receives the same prompt. Evaluate the actual working result, not just a
 
 Record the model, prompt, browser, device and test conditions alongside every score. Clearly distinguish measured results from subjective ratings.
 
+
+---
+
+## 🏆 AI leaderboard
+
+<sub>Community starting ranking · Free plans · Not a verified benchmark</sub>
+
+| Rank | AI | Plan |
+| --- | --- | --- |
+| 🥇 1 | Claude | Free |
+| 🥈 2 | GPT (ChatGPT) | Free |
+| 🥉 3 | Gemini | Free |
+
+> **Ranking warning:** This is a preliminary subjective ranking, not a measured or independently verified result. Results depend on the model, prompt, usage limits, platform and test conditions. Paid plans may perform better or offer access to different models and tools; the ranking may change. No paid-plan ranking has been established.
+
+## ◈ Official benchmark prompt
+
+Copy the prompt below into each AI. Replace [platform] with the same target platform for every test. Keep the prompt and test conditions identical.
+
+```text
+ROLE
+Principal graphics engineer and motion designer. Build an iOS 27-style Liquid Glass UI in [platform]
+
+PROCESS
+1. Inspect the project and list your plan.
+2. Build the material, then motion, then components.
+3. Keep a checklist of every effect. Don't advance until the current one passes.
+
+EFFECTS AND PASS TESTS
+- Lensing: grid lines bend at the rim, stay straight in the center.
+- Dispersion: faint color split at the rim only.
+- Highlights and Fresnel: move correctly with the light.
+- Frost and tint: the Clear-to-Tinted slider visibly changes both.
+- Adaptivity: text stays readable over white, black and busy photos.
+- Press: squash, stretch, touch glow and springy recovery.
+- Merge: two dragged shapes join and split like droplets.
+- Morph: buttons expand into menus without jumping.
+- Controls: slider and toggle thumbs become lenses while dragged.
+- Navigation: tab bar shrinks, sheets expand, apps zoom open and closed, all interruptible.
+- Accessibility: Reduce Transparency, Increase Contrast and Reduce Motion work.
+
+RULES
+Real GPU shader. No placeholders, dead buttons, fake effects or TODOs. 60fps, measured with an on-screen FPS counter.
+
+DELIVERY
+Complete runnable code, a debug screen to toggle each effect, and a final pass/fail table. Mark anything you couldn't test as untested, never as passed.
+```
+
+## ◎ Results and verification
+
+| AI | Free plan rank | Score / 100 | Test status |
+| --- | ---: | --- | --- |
+| Claude | 1 | — | Untested |
+| GPT (ChatGPT) | 2 | — | Untested |
+| Gemini | 3 | — | Untested |
+
+The order above is a starting opinion, not evidence of completed tests. Record exact model versions, date, platform, hardware, FPS measurements and pass/fail results before assigning scores. Paid plans must be tested separately.
+
+### Effect checklist
+
+- [ ] Lensing and dispersion
+- [ ] Highlights and Fresnel
+- [ ] Frost, tint and adaptivity
+- [ ] Press, merge and morph
+- [ ] Controls and navigation
+- [ ] Accessibility settings
+- [ ] GPU shader and measured FPS
+- [ ] Runnable code and debug screen
+
+
 ## ◇ Roadmap
 
 - [ ] Publish the shared benchmark prompt
