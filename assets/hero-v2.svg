@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440"><defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050a19"/><stop offset=".5" stop-color="#191337"/><stop offset="1" stop-color="#06233a"/></linearGradient>
+<linearGradient id="rim" x2="1" y2="1"><stop stop-color="#b2fbff"/><stop offset=".35" stop-color="#8492ff"/><stop offset=".65" stop-color="#e4b7ff"/><stop offset="1" stop-color="#39dcff"/></linearGradient>
+<linearGradient id="glass" x2="1" y2="1"><stop stop-color="#b8faff" stop-opacity=".3"/><stop offset=".48" stop-color="#7c7aff" stop-opacity=".07"/><stop offset="1" stop-color="#7edaff" stop-opacity=".2"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#765cff" stop-opacity=".65"/><stop offset="1" stop-color="#765cff" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a7baff" stroke-opacity=".09"/></pattern>
+</defs><rect width="1200" height="440" rx="22" fill="url(#bg)"/><rect width="1200" height="440" rx="22" fill="url(#grid)"/><ellipse cx="885" cy="220" rx="315" ry="220" fill="url(#halo)"/>
+<g transform="translate(884 217) rotate(-15)">
+<rect x="-145" y="-145" width="290" height="290" rx="64" transform="translate(22 22)" fill="#182047" stroke="#7b80f4" stroke-width="2"/>
+<rect x="-145" y="-145" width="290" height="290" rx="64" fill="url(#glass)" stroke="url(#rim)" stroke-width="3"/>
+<rect x="-133" y="-133" width="266" height="266" rx="53" fill="none" stroke="#e2faff" stroke-opacity=".35"/>
+<path d="M0 -85L85 0 0 85 -85 0Z" fill="url(#glass)" stroke="url(#rim)" stroke-width="5"/>
+<path d="M0 -50L50 0 0 50 -50 0Z" fill="#b8caff" fill-opacity=".22" stroke="#d8faff" stroke-width="2"/>
+<path d="M-95 -112 Q-30 -140 78 -114" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="64" y="76" fill="#aebcff" font-size="16" font-weight="bold" letter-spacing="5">OVEROS / GRAPHICS LAB</text>
+<text x="58" y="192" fill="#fff" font-size="98" font-weight="bold" letter-spacing="-5">OverGlass</text>
+<text x="64" y="243" fill="#d3ddff" font-size="27">Liquid Glass AI Benchmark</text>
+<text x="64" y="285" fill="#b4c3ed" font-size="18">A lab for materials, motion and measurable results.</text>
+<rect x="64" y="326" width="385" height="48" rx="24" fill="url(#glass)" stroke="url(#rim)"/>
+<text x="87" y="356" fill="#e3edff" font-size="15" font-weight="bold" letter-spacing="2">RENDER / TEST / COMPARE</text>
+</g></svg>
