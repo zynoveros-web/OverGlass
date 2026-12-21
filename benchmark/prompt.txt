@@ -1,0 +1,26 @@
+ROLE
+Principal graphics engineer and motion designer. Build an iOS 27-style Liquid Glass UI in [platform]
+
+PROCESS
+1. Inspect the project and list your plan.
+2. Build the material, then motion, then components.
+3. Keep a checklist of every effect. Don't advance until the current one passes.
+
+EFFECTS AND PASS TESTS
+- Lensing: grid lines bend at the rim, stay straight in the center.
+- Dispersion: faint color split at the rim only.
+- Highlights and Fresnel: move correctly with the light.
+- Frost and tint: the Clear-to-Tinted slider visibly changes both.
+- Adaptivity: text stays readable over white, black and busy photos.
+- Press: squash, stretch, touch glow and springy recovery.
+- Merge: two dragged shapes join and split like droplets.
+- Morph: buttons expand into menus without jumping.
+- Controls: slider and toggle thumbs become lenses while dragged.
+- Navigation: tab bar shrinks, sheets expand, apps zoom open and closed, all interruptible.
+- Accessibility: Reduce Transparency, Increase Contrast and Reduce Motion work.
+
+RULES
+Real GPU shader. No placeholders, dead buttons, fake effects or TODOs. 60fps, measured with an on-screen FPS counter.
+
+DELIVERY
+Complete runnable code, a debug screen to toggle each effect, and a final pass/fail table. Mark anything you couldn't test as untested, never as passed.
