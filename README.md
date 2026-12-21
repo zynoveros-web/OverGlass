@@ -1,16 +1,18 @@
 <div align="center">
 
+![OverGlass — Liquid Glass AI Benchmark](assets/overglass-banner.svg)
+
 # ◈ OverGlass
 
-### The Liquid Glass AI Benchmark
+**A graphics lab for the next generation of glass interfaces.**
 
-**Where AI meets the future of glass interfaces.**
+`GRAPHICS LAB` · `AI BENCHMARK` · `OVEROS`
 
 [![GitHub stars](https://img.shields.io/github/stars/zynoveros-web/OverGlass?style=for-the-badge&color=6478ff)](https://github.com/zynoveros-web/OverGlass/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/zynoveros-web/OverGlass?style=for-the-badge&color=8b5cf6)](https://github.com/zynoveros-web/OverGlass/forks)
 [![GitHub issues](https://img.shields.io/github/issues/zynoveros-web/OverGlass?style=for-the-badge&color=06b6d4)](https://github.com/zynoveros-web/OverGlass/issues)
 
-[Explore the project](#-the-vision) · [Benchmark](#-benchmark) · [Roadmap](#-roadmap) · [Contribute](#-contribute)
+[Explore](#-the-vision) · [Glass lab](#-glass-laboratory) · [Leaderboard](#-ai-leaderboard) · [Prompt](#-official-benchmark-prompt) · [Roadmap](#-roadmap) · [Contribute](#-contribute)
 
 </div>
 
@@ -68,6 +70,9 @@ Record the model, prompt, browser, device and test conditions alongside every sc
 
 ## ◈ Official benchmark prompt
 
+<details>
+<summary><strong>▸ Open the full benchmark prompt</strong></summary>
+
 Copy the prompt below into each AI. Replace [platform] with the same target platform for every test. Keep the prompt and test conditions identical.
 
 ```text
@@ -98,6 +103,8 @@ Real GPU shader. No placeholders, dead buttons, fake effects or TODOs. 60fps, me
 DELIVERY
 Complete runnable code, a debug screen to toggle each effect, and a final pass/fail table. Mark anything you couldn't test as untested, never as passed.
 ```
+
+</details>
 
 ## ◎ Results and verification
 
@@ -143,8 +150,10 @@ OverGlass is in its early planning stage. Features listed above are goals, not c
 
 <div align="center">
 
-**OverGlass** · An OverOS project
+**◈ OverGlass** · An OverOS project
 
 *Build. Compare. Refine.*
+
+[Back to top](#-overglass)
 
 </div>
